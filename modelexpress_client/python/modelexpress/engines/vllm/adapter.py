@@ -84,6 +84,7 @@ _PROCESS_LOCAL_HIDDEN_CLASSES = frozenset(
         ("vllm.models.kimi_k3.nvidia.ops.latent_moe_tail", "KimiK3LatentMoETailOp"),
         ("vllm.model_executor.kernels.linear.cute_dsl.gemm_rs_ar", "GemmRsAr"),
         ("vllm.models.common.ops.gemm_rs_ar", "GemmRsAr"),
+        ("vllm.v1.attention.ops.dcp", "MLADCPManager"),
         ("vllm.v1.attention.ops.cp_common", "DirectCPWorkspace"),
     }
 )
